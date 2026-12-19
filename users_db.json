@@ -1,0 +1,9 @@
+{
+  "farmer@demo.com": {
+    "email": "farmer@demo.com",
+    "full_name": "Demo Farmer",
+    "password_hash": "fcf730b6d95236ecd3c9fc2d92d7b6b2bb061514961aec041d6c7a7192f592e4",
+    "role": "owner",
+    "created_at": 1797715596.9676957
+  }
+}

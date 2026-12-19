@@ -1,0 +1,28 @@
+{
+  "farm_id": "farm1",
+  "beds": [
+    {
+      "moist": 55.95331059332649,
+      "valve": true,
+      "litres": 4.0
+    },
+    {
+      "moist": 49.03396695698008,
+      "valve": true,
+      "litres": 4.0
+    },
+    {
+      "moist": 63.68394946541985,
+      "valve": true,
+      "litres": 2.0
+    },
+    {
+      "moist": 45.89745146670171,
+      "valve": true,
+      "litres": 4.0
+    }
+  ],
+  "tank": 486.0,
+  "history": [],
+  "updated_at": "2026-12-19T21:55:23.153793"
+}
