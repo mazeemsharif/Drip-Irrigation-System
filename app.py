@@ -29,8 +29,7 @@ if not GROQ_API_KEY:
         except Exception:
             continue
 api_key = str(GROQ_API_KEY or os.getenv("GROQ_API_KEY", "")).strip().strip('"').strip("'")
-model = "llama-3.3-70b-versatile"
-
+model = "openai/gpt-oss-120b"
 # ------------------------------------------------------------------ 3D LOOK (CSS)
 st.markdown("""
 <style>
